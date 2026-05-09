@@ -1,0 +1,23 @@
+{% load static %}
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Skin Disease & Melanoma Detector</title>
+    <link rel="stylesheet" href="{% static 'webapp/style.css' %}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Skin Disease & Melanoma Detector</h1>
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Upload & Analyze</button>
+        </form>
+        <p><small>For research only — not a medical diagnosis.</small></p>
+    </div>
+</body>
+
+</html>
